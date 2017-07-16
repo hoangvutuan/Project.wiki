@@ -3,3 +3,5 @@ http://www.linuxquestions.org/questions/linux-software-2/which-program-plays-vob
 
 instal mpplayer:
 http://www.debianadmin.com/install-mplayer-ubuntu.html
+
+https://askubuntu.com/questions/593547/mplayer-bug-fix-1218510
