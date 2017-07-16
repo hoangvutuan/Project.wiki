@@ -5,3 +5,9 @@ instal mpplayer:
 http://www.debianadmin.com/install-mplayer-ubuntu.html
 
 https://askubuntu.com/questions/593547/mplayer-bug-fix-1218510
+
+
+https://askubuntu.com/questions/593547/mplayer-bug-fix-1218510
+
+VERY GOOD
+->https://ubuntuforums.org/archive/index.php/t-2132688.html
