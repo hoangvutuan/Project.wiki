@@ -12,3 +12,5 @@ http://hvazone.com/thu-vien-500-cau-hoi-phong-van-cua-nha-tuyen-dung-ve-thuat-to
 
 Inversion
 http://www.techiedelight.com/inversion-count-array/
+Good:
+http://www.geeksforgeeks.org/counting-inversions/
